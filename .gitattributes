@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.pdf binary
+*.docx binary
+*.png binary
