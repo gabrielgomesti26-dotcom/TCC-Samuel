@@ -1,0 +1,126 @@
+test_11_nome_com_acentos_e_valido (test_ampliado.ValidacaoEAcaoTestes.test_11_nome_com_acentos_e_valido) ... ok
+test_12_espacos_apenas_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_12_espacos_apenas_sao_invalidos) ... ok
+test_13_nome_com_controle_e_invalido (test_ampliado.ValidacaoEAcaoTestes.test_13_nome_com_controle_e_invalido) ... ok
+test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) ... 
+  test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='CON') ... FAIL
+  test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='con.txt') ... FAIL
+  test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='PRN') ... FAIL
+  test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='AUX.csv') ... FAIL
+  test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='NUL') ... FAIL
+  test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='COM1') ... FAIL
+  test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='LPT9') ... FAIL
+test_15_nome_com_ponto_final_e_invalido (test_ampliado.ValidacaoEAcaoTestes.test_15_nome_com_ponto_final_e_invalido) ... FAIL
+test_16_alias_documentos_funciona (test_ampliado.ValidacaoEAcaoTestes.test_16_alias_documentos_funciona) ... ok
+test_17_local_padrao_e_desktop (test_ampliado.ValidacaoEAcaoTestes.test_17_local_padrao_e_desktop) ... ok
+test_18_pasta_ja_criada_retorna_existente (test_ampliado.ValidacaoEAcaoTestes.test_18_pasta_ja_criada_retorna_existente) ... ok
+test_19_listagem_vazia (test_ampliado.ValidacaoEAcaoTestes.test_19_listagem_vazia) ... ok
+test_20_listagem_inclui_arquivo (test_ampliado.ValidacaoEAcaoTestes.test_20_listagem_inclui_arquivo) ... ok
+test_21_copia_arquivo_sem_alterar_original (test_ampliado.ValidacaoEAcaoTestes.test_21_copia_arquivo_sem_alterar_original) ... ok
+test_22_copia_pasta_recursiva (test_ampliado.ValidacaoEAcaoTestes.test_22_copia_pasta_recursiva) ... ok
+test_23_cancelamento_de_movimento (test_ampliado.ValidacaoEAcaoTestes.test_23_cancelamento_de_movimento) ... ok
+test_24_movimento_confirmado (test_ampliado.ValidacaoEAcaoTestes.test_24_movimento_confirmado) ... ok
+test_25_renomear_confirmado (test_ampliado.ValidacaoEAcaoTestes.test_25_renomear_confirmado) ... ok
+test_26_arquivo_ausente (test_ampliado.ValidacaoEAcaoTestes.test_26_arquivo_ausente) ... ok
+test_27_origem_e_destino_iguais (test_ampliado.ValidacaoEAcaoTestes.test_27_origem_e_destino_iguais) ... ok
+test_28_destino_sem_pasta (test_ampliado.ValidacaoEAcaoTestes.test_28_destino_sem_pasta) ... ok
+test_29_acao_desconhecida (test_ampliado.ValidacaoEAcaoTestes.test_29_acao_desconhecida) ... ok
+test_30_argumentos_malformados (test_ampliado.ValidacaoEAcaoTestes.test_30_argumentos_malformados) ... ok
+test_31_argumentos_faltantes (test_ampliado.ValidacaoEAcaoTestes.test_31_argumentos_faltantes) ... ok
+test_32_lista_de_ferramentas_sem_repeticoes (test_ampliado.ValidacaoEAcaoTestes.test_32_lista_de_ferramentas_sem_repeticoes) ... ok
+test_33_pesquisa_vazia_bloqueada (test_ampliado.ValidacaoEAcaoTestes.test_33_pesquisa_vazia_bloqueada) ... ok
+test_34_pesquisa_url_codifica_acentos (test_ampliado.ValidacaoEAcaoTestes.test_34_pesquisa_url_codifica_acentos) ... ok
+test_35_pesquisa_erro_ao_abrir_navegador (test_ampliado.ValidacaoEAcaoTestes.test_35_pesquisa_erro_ao_abrir_navegador) ... ok
+test_36_so_windows_para_gui (test_ampliado.ValidacaoEAcaoTestes.test_36_so_windows_para_gui) ... ok
+test_37_espera_limitada_a_cinco_segundos (test_ampliado.ValidacaoEAcaoTestes.test_37_espera_limitada_a_cinco_segundos) ... ok
+test_38_espera_negativa_vira_zero (test_ampliado.ValidacaoEAcaoTestes.test_38_espera_negativa_vira_zero) ... ok
+test_39_nome_app_com_injecao_e_bloqueado (test_ampliado.ValidacaoEAcaoTestes.test_39_nome_app_com_injecao_e_bloqueado) ... ok
+test_40_abrir_alias_por_path_sem_shell (test_ampliado.ValidacaoEAcaoTestes.test_40_abrir_alias_por_path_sem_shell) ... ok
+test_41_abertura_vazia_recusada (test_ampliado.ValidacaoEAcaoTestes.test_41_abertura_vazia_recusada) ... ok
+test_42_sem_ferramenta_de_terminal (test_ampliado.ValidacaoEAcaoTestes.test_42_sem_ferramenta_de_terminal) ... ok
+test_caminho_fica_na_pasta_conhecida (test_core.SamuelActionsTests.test_caminho_fica_na_pasta_conhecida) ... ok
+test_criar_pasta_fake (test_core.SamuelActionsTests.test_criar_pasta_fake) ... ok
+test_ferramenta_desconhecida (test_core.SamuelActionsTests.test_ferramenta_desconhecida) ... ok
+test_houve_remocao_do_shell_arbitrario (test_core.SamuelActionsTests.test_houve_remocao_do_shell_arbitrario) ... ok
+test_limita_resposta_invalida (test_core.SamuelActionsTests.test_limita_resposta_invalida) ... ok
+test_local_invalido (test_core.SamuelActionsTests.test_local_invalido) ... ok
+test_nao_remove_sem_confirmacao (test_core.SamuelActionsTests.test_nao_remove_sem_confirmacao) ... ok
+test_nao_sobrescreve_arquivo (test_core.SamuelActionsTests.test_nao_sobrescreve_arquivo) ... ok
+test_rejeita_caminho_traversal (test_core.SamuelActionsTests.test_rejeita_caminho_traversal) ... ok
+test_rejeita_nome_vazio (test_core.SamuelActionsTests.test_rejeita_nome_vazio) ... ok
+
+======================================================================
+FAIL: test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='CON')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Samuel_TCC/tests/test_ampliado.py", line 25, in test_14_nomes_reservados_do_windows_sao_invalidos
+    with self.subTest(nome=nome), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='con.txt')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Samuel_TCC/tests/test_ampliado.py", line 25, in test_14_nomes_reservados_do_windows_sao_invalidos
+    with self.subTest(nome=nome), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='PRN')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Samuel_TCC/tests/test_ampliado.py", line 25, in test_14_nomes_reservados_do_windows_sao_invalidos
+    with self.subTest(nome=nome), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='AUX.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Samuel_TCC/tests/test_ampliado.py", line 25, in test_14_nomes_reservados_do_windows_sao_invalidos
+    with self.subTest(nome=nome), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='NUL')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Samuel_TCC/tests/test_ampliado.py", line 25, in test_14_nomes_reservados_do_windows_sao_invalidos
+    with self.subTest(nome=nome), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='COM1')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Samuel_TCC/tests/test_ampliado.py", line 25, in test_14_nomes_reservados_do_windows_sao_invalidos
+    with self.subTest(nome=nome), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_14_nomes_reservados_do_windows_sao_invalidos (test_ampliado.ValidacaoEAcaoTestes.test_14_nomes_reservados_do_windows_sao_invalidos) (nome='LPT9')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Samuel_TCC/tests/test_ampliado.py", line 25, in test_14_nomes_reservados_do_windows_sao_invalidos
+    with self.subTest(nome=nome), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_15_nome_com_ponto_final_e_invalido (test_ampliado.ValidacaoEAcaoTestes.test_15_nome_com_ponto_final_e_invalido)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/Samuel_TCC/tests/test_ampliado.py", line 29, in test_15_nome_com_ponto_final_e_invalido
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.016s
+
+FAILED (failures=8)
