@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Windows e IDEs
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Dados locais / potenciais informações privadas
+modelo-voz-pt/
+vosk-model*/
+*.log.local
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite
+*.db
+capturas/*
+!capturas/front_end_previa.png
+Samuel_Capturas/
