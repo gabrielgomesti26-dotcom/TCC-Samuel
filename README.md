@@ -90,19 +90,3 @@ Os testes incluídos são *unitários* para validação de nomes, manipulação 
 - Qwen2.5-VL no Ollama: https://ollama.com/library/qwen2.5vl
 
 **Status:** estrutura e testes de lógica preparados; a integração real com Windows + Ollama precisa ser verificada no equipamento do autor do TCC.
-
-## Revisão conforme parecer do orientador Mori (14/11/2026)
-
-- A suíte de testes foi ampliada de 10 para **42 casos unitários**: os originais em `tests/test_core.py` e 32 adicionais em `tests/test_ampliado.py`.
-- Na primeira execução da nova suíte, foram encontradas **8 falhas de asserção**: sete subcasos com nomes de dispositivo reservados do Windows e um caso com ponto final. O código `samuel/core.py` foi corrigido em `sanitize_filename` e os 42 testes passaram na segunda execução.
-- Os arquivos `teste_mori_primeira_tentativa.log` e `testes_mori_final.log` preservam os registros. Os testes utilizam mocks e arquivos temporários: **não são medições do desempenho do Samuel no Windows**.
-- O `roteiro_testes_windows.csv` contém **24 cenários funcionais ainda pendentes de execução**, com campos para evidências, erros, intervenções e repetição.
-- Os documentos `TCC_Samuel_corrigido_Mori.docx` (editável) e PDF correspondente incorporam fundamentação de IA/ML/DL, justificativa de Python/Windows, resultados verificáveis e espaços para capturas reais.
-
-Para os testes Windows, use **arquivos de demonstração**, não dados importantes. Preencha a coluna de resultados apenas após conferir o estado final no próprio aplicativo.
-
-## Publicação no GitHub
-
-Repositório recomendado: `gabrielgomesti26-dotcom/TCC-Samuel` com visibilidade **privada** enquanto o trabalho acadêmico estiver em revisão. A publicação final deve ser autorizada pelo autor.
-
-O projeto não inclui tokens de API reais. `api_key="ollama"` é apenas um valor fictício exigido pela biblioteca OpenAI para a API local do Ollama. O arquivo `.gitignore` evita incluir capturas reais de usuários, ambientes virtuais e segredos locais.
